@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "type": "tools",
+  "slug": "dependency_health_audit",
+  "displayName": "Package Dependency & Script Auditor",
+  "version": "1.0.0",
+  "category": "diagnostics",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Audits workspace package.json dependencies, devDependencies, Node engines, and lockfile presence.",
+  "runnerType": "script",
+  "mode": "read_only",
+  "parametersSchema": {
+    "type": "object",
+    "properties": {
+      "subDir": {
+        "type": "string",
+        "description": "Optional relative subdirectory containing package.json."
+      }
+    },
+    "required": []
+  },
+  "entry": "handler.js",
+  "permissions": [
+    "fs.workspace"
+  ],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/dependency_health_audit#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/dependency_health_audit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/dependency_health_audit.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/dependency_health_audit"
+  }
+}
